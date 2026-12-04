@@ -10,7 +10,7 @@ const hankenGrotesk = Hanken_Grotesk({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://irenecheung.net"),
-  title: "Irene Cheung, Product Designer, Design Engineer",
+  title: "Irene Cheung",
   description: "Product designer who ships code. Case studies in internal tools, data workflows, and human-AI interaction.",
   openGraph: {
     title: "Irene Cheung, Product Designer, Design Engineer",
